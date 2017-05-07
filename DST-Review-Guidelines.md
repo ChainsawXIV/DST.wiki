@@ -6,6 +6,16 @@ Note that DST review is performed by volunteers, and while we'll do our best to 
 
 Before approving your template, a DST moderator will review your code for technical considerations, perform basic tests on your sheet's functionality within a test campaign, and ask you to resolve any issues discovered. That said, it's our expectation that you have functionally tested your sheet against the requirements below, as well as testing out any custom functionality you've included - in short, you're responsible for finding and fixing your own bugs.
 
+## Core Standards
+There are a few high level standards which every DST should meet, even before considering any technical or functional factors. Prospective authors should review these before starting work, and DST moderators should check these standards before anything else. Some of these standards may be waved at the moderators' discretion, but generally will not be.
+
+* The new DST should be meaningfully different from any existing DSTs for the system.
+    * If fixes are needed to an existing DST, a new author can adopt that template instead.
+* Authors creating a DST based on another author's work should seek permission from them.
+    * In the event that the original author doesn't respond, silence may be taken as consent.
+* DSTs should be created for use by everyone, not just use in the author's own campaign.
+* Every DST requires a unique slug from all other DSTs (this requirement is not optional).
+
 ## Code Review
 
 The reviewer will go to your sheet's entry on the [template list](https://www.obsidianportal.com/dynamic_sheet_templates), and review your submitted code ([example](https://www.obsidianportal.com/dynamic_sheet_templates/2)) and update notes (where applicable) for compliance with technical requirements:
@@ -39,6 +49,11 @@ The reviewer will go to your sheet's entry on the [template list](https://www.ob
     * Contact [ChainsawXIV](https://www.obsidianportal.com/profile/ChainsawXIV) via OP's messaging system for review of prospective sources.
 * The code should not be minified, and should be in a generally human-readable state.
 
-
 ## Functional Review
+
+Once code review has been completed, and any issues have been resolved, the template should undergo a cursory hands-on review to check for any problematic layout issues, obviously broken functionality, and so on. DST moderators (as well as a DST's author) can use non-approved DSTs, so it is _not_ necessary to approve a DST before performing these checks.
+
+Functional review should be performed in a clean test campaign, with no custom CSS, no width override setting, and generally no configuration changes at all aside from setting the game system. All DSTs are expected to function in this baseline, not just in the context of the author's (or any other user's) custom campaign site.
+
+### Review Process
 
