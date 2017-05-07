@@ -64,4 +64,6 @@ Functional review should be performed in a clean test campaign, with no custom C
 
 ## Updated Sheets
 
-If the submission being reviewed is an update to an existing sheet, the DST moderator will also need to ensure that the update doesn't cause users of the previous version to lose data. To enable this, the author should provide a link to a character saved using the previous version which has _not_ been saved with the updated sheet, and the reviewer should confirm that all of the data is correctly loaded.
+If the submission being reviewed is an update to an existing sheet, the DST moderator will also need to ensure that the update doesn't cause users of the previous version to lose data. To enable this, the author should provide a link to a character saved using the previous version which has _not_ been saved with the updated sheet, and the reviewer should confirm that all of the data is loaded.
+
+Because it is not possible for either a moderator or a DST's author to use the previous sheet version once an update has been submitted, this step requires preparation on the part of the DST's author, or the cooperation of a third user. In light of this, a moderator may wave this check if he or she is satisfied the update wouldn't have impacted saving and loading of data. No actual data loss is acceptable however.
