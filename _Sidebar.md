@@ -1,31 +1,21 @@
-Authoring DSTs
+**Authoring DSTs**
 
-    Starter Guide
+    Starter Guide  
+    DST Dev Kit  
+    Review Process  
 
-    DST Dev Kit
+**DST Libraries**
 
-    Review Process
+    Check Boxes  
+    Editable Fields  
+    Data Import  
+    Dynamic Lists  
+    Pips Rows  
+    Sheet Tabs  
+    Tool Tips  
+    Utilities  
 
-DST Libraries
+**OP Tools**
 
-    Check Boxes
-
-    Editable Fields
-
-    Data Import
-
-    Dynamic Lists
-
-    Pips Rows
-
-    Sheet Tabs
-
-    Tool Tips
-
-    Utilities
-
-OP Tools
-
-    DST Class Ripper
-
-    OP Backup Ripper
+    DST Class Ripper  
+    OP Backup Ripper  
