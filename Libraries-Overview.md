@@ -83,9 +83,11 @@ The final `<span>` within the list is the actual field which will store the data
 In addition to the lists themselves, the function will convert elements in `context` to buttons for adding list items (with class `add` and `addto_[list name]`), and drop zones for deleting them (with class `trash`), where applicable.
 
 **Delete Drop Zone**
+
     <span class="interface trash"></span>
 
 **Add Item Button**
+
     <span class="interface add addto_mutations" title="Add Merit or Flaw"></span>
 
 **Field Methods**
