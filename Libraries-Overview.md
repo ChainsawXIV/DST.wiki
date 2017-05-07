@@ -2,10 +2,24 @@ The CSX libraries are designed to provide enhanced UI options for creating DSTs.
 
 # Components
 
+Every component is applied to a page or portion of the page by invoking its function with the parent level element to be modified passed as the `context` parameter. All elements within `context` will be processed.
+
+All elements expect the existence of a variable called `csx_opts` in the global scope, which is an object containing various configuration values, similar to:
+
+	csx_opts = {
+		'setupCallback': function(item){chainsawxiv_dd4e_setup(item);},
+		'uiContainer': function(){return document;},
+		'defaultFieldValue':'',
+		'imagePath':'https://chainsawxiv.github.io/DST/common/images/',
+		'defaultContext':document.getElementById(data.containerId),
+		'uiContainer':csx_opts.defaultContext.querySelector('.uicontainer'),
+		'isEditable':data.isEditable
+	};
+
 ## Check Boxes
 ([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_check.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_check.css))
 
-Converts each element in `context` with the `check` class into a check box type UI element. All `check` elements are expected to be `<span>` elements which are also tagged with the `dsf` and `dsf_[field name]` classes which would cause it to be saved as a text value by default.
+Converts each element in `context` with the `check` class into a check box type UI element. All `check` elements are expected to be `<span>` elements which are also tagged with the `dsf` and `dsf_[field name]` classes which would cause it to be saved as a text value by default. The element should also be tagged with the `readonly` class, to prevent it from being turned into an editable text field.
 
 A check mark is comprised of two nested `<div>` elements, an inner element with the `checkBorder` class, and an out element with the `checkMark` class, and either the `checkOn` or `checkOff` class depending on the status of the check box, both of which are placed within the original `<span>`. Default appearance is defined in the associated CSS file, but can be overridden as desired.
 
@@ -18,6 +32,19 @@ A check mark is comprised of two nested `<div>` elements, an inner element with 
 * **field.onUpdate()** - Callback when toggled. Override as desired.
 
 ## Editable Fields
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_edit.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_edit.css))
+
+Converts each element in `context` with the `dsf` or `edit` classes into an inline editable text field with basic formatting support.
+
+
+
+**Field Methods**
+* **field.value()** - Returns the current value of the checkbox element.
+* **field.render()** - Converts the raw text form of the field to checkbox mode.
+* **field.unrender()** - Converts the checkbox back to its raw text form.
+* **field.activate()** - Makes the checkbox interactable for the user.
+* **field.click()** - Toggles the state of the checkbox.
+* **field.onUpdate()** - Callback when toggled. Override as desired.
 
 ## Data Import
 
