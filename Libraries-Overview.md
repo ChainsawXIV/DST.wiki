@@ -80,7 +80,9 @@ The `oldfields` element contains a stringified JSON object which is used to conv
 
 The final `<span>` within the list is the actual field which will store the data from your list (in the form of a stringified JSON blob). As its classes imply, it is a totally standard text field which is both hidden and read only. Make sure that the field name you use matches the name for the list itself.
 
-In addition to the lists themselves, the function will convert elements in `context` to buttons for adding list items (with class `add` and `addto_[list name]`), and drop zones for deleting them (with class `trash`), where applicable.
+Optionally, a list may contain one or more `<div>` elements with class `column` used to arrange the contents into columns. You can include any number of columns, and content will be split between them.
+
+In addition to the lists themselves, the function will convert elements in `context` to buttons for adding list items (with class `add` and `addto_[list name]`), drop zones for deleting them (with class `trash`), a button to auto-balance the items across columns (with class `balance` and `balance_[list name]`), and a button to toggle auto-balancing of content (with class `autobalance` and `autobalance_[list name]`) where applicable.
 
 **Delete Drop Zone**
 
@@ -89,6 +91,16 @@ In addition to the lists themselves, the function will convert elements in `cont
 **Add Item Button**
 
     <span class="interface add addto_mutations" title="Add Merit or Flaw"></span>
+
+**Balance Button**
+
+    <span class="interface balance balance_mutations"></span>
+
+**Autobalance Toggle**
+
+    <span class="interface readonly check dsf dsf_charms_autobalance autobalance autobalance_charms">1</span>
+
+Note that the autobalance toggle uses the `check` UI element outlined above for control, and stores the player's preference for each list with the rest of the sheet. You'll therefore want to include the `check` component if you want to use this option in this way.
 
 **Field Methods**
 * **field.value()** - Returns the current value of the checkbox element.
