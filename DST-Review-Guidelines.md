@@ -23,7 +23,7 @@ The reviewer will go to your sheet's entry on the [template list](https://www.ob
 * All CSS classes must be name-spaced with `div.[slug]` to contain them to the sheet itself.
 * Any external resources included via `@import` must come from a public, trusted source.
     * [Google web fonts](https://fonts.google.com/) may be used in this way, but other font sources should be vetted.
-    * [Common source files](https://github.com/ChainsawXIV/DST/tree/master/common) may be referenced from this repository via GitHub Pages.
+    * [Common source files](https://github.com/ChainsawXIV/DST/tree/master/common) may be referenced from this repository directly ([example](https://chainsawxiv.github.io/DST/common/css/csx_exalted_common.css)).
     * An individual sheet's CSS should be provided directly, not linked externally.
     * Contact [ChainsawXIV](https://www.obsidianportal.com/profile/ChainsawXIV) via OP's messaging system for review of other sources.
 
