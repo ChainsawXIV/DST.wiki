@@ -1,4 +1,12 @@
-The CSX libraries are designed to provide enhanced UI options for creating DSTs. You can use any combination of these libraries for your DST, but you should package them up into a single pair of files to improve loading times. The batch files in the [common/js](https://github.com/ChainsawXIV/DST/tree/master/common/js) and [common/css](https://github.com/ChainsawXIV/DST/tree/master/common/css) directories can facilitate this. The packages currently supported by default are:
+The CSX libraries are designed to provide enhanced UI options for creating DSTs.
+
+# Component Libraries
+
+
+
+# Common Files
+
+You can use any combination of these libraries for your DST, but you should package them up into a single pair of files to improve loading times. The batch files in the [common/js](https://github.com/ChainsawXIV/DST/tree/master/common/js) and [common/css](https://github.com/ChainsawXIV/DST/tree/master/common/css) directories can facilitate this. The packages currently supported by default are:
 
 * **csx_dd4e_common** ([JavaScript](https://chainsawxiv.github.io/DST/common/js/csx_dd4e_common.js), [CSS](https://chainsawxiv.github.io/DST/common/css/csx_dd4e_common.css)) includes Utils, Edit, List, Tab, Tip, and Import and is designed to support 4th Edition Dungeons & Dragons.
 
@@ -22,3 +30,6 @@ To use these libraries, you will need to include both the JS and CSS file(s) for
 **CSS Include**
 
 	@import url(https://chainsawxiv.github.io/DST/common/css/csx_dd4e_common.css);
+
+# Configuration & Setup
+
