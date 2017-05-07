@@ -1,8 +1,8 @@
-Authoring DSTs
+* Authoring DSTs
     * Starter Guide
     * DST Dev Kit
     * [Review Process](https://github.com/ChainsawXIV/DST/wiki/DST-Review-Guidelines)
-DST Libraries
+* DST Libraries
     * Check Boxes
     * Editable Fields
     * Data Import
@@ -11,6 +11,6 @@ DST Libraries
     * Sheet Tabs
     * Tool Tips
     * Utilities
-OP Tools
+* OP Tools
     * DST Class Ripper
     * OP Backup Ripper
