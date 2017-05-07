@@ -15,5 +15,4 @@
 * Utilities  
 
 **OP Tools**
-* DST Class Ripper  
-* OP Backup Ripper  
+* Class Ripper  
