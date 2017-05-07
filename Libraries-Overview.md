@@ -74,7 +74,7 @@ The element in question is expected to be a `<ul>` a class in the form of `list_
 		<span class="dsf dsf_mutations readonly hidden"></span>
 	</ul>
 
-The `li` with the `proto` class is the template for each item in the list, and must contain the `handle` div, which users will click on to drag the item. Editable fields (of whatever type) may be placed here, but use the `dslf` and `dslf_[field name]` classes to define how they will be saved, rather than the standard `dsf` and `dsf_[field name]`.
+The `li` with the `proto` class is the template for each item in the list, and must have the `item` class and contain the `handle` div, which users will click on to drag the item. Editable fields (of whatever type) may be placed here, but use the `dslf` and `dslf_[field name]` classes to define how they will be saved, rather than the standard `dsf` and `dsf_[field name]`.
 
 The `oldfields` element contains a stringified JSON object which is used to convert lists from a previous list system to the new system, and maps each old field to a new field. Each object in the array contains a set of key and value pairs which define a field in the row, allowing multiple lists to be compiled into one. You are unlikely to use this, but should define it - simply make a key value pair for each field in your rows, where key and value are the same.
 
@@ -103,12 +103,17 @@ In addition to the lists themselves, the function will convert elements in `cont
 Note that the autobalance toggle uses the `check` UI element outlined above for control, and stores the player's preference for each list with the rest of the sheet. You'll therefore want to include the `check` component if you want to use this option in this way.
 
 **Field Methods**
-* **field.value()** - Returns the current value of the checkbox element.
-* **field.render()** - Converts the raw text form of the field to checkbox mode.
-* **field.unrender()** - Converts the checkbox back to its raw text form.
-* **field.activate()** - Makes the checkbox interactable for the user.
-* **field.click()** - Toggles the state of the checkbox.
-* **field.onUpdate()** - Callback when toggled. Override as desired.
+* **field.load()** - Parses the default string field value and populates the list.
+* **field.clear()** - Removes all the items from a list.
+* **field.render(**listData**)** - Fills the list with items based on a data object.
+* **field.unrender()** - Fills the list's storage field with it's JSON string value.
+* **field.addItem(**data**)** - Creates a new item in the list with the provided data.
+* **field.makeDragable(**item**)** - Enables dragging for a given list item.
+* **contentHeight()** - Returns the height in pixels of the contents of the list.
+* **balanceColumns()** - Rebalances the contents of the list over its columns.
+
+**Field Properties**
+* **field.lastColumn** - For multi-column lists, the element of the last column.
 
 ## Pips Rows
 
