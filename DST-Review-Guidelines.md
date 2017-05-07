@@ -22,10 +22,10 @@ The reviewer will go to your sheet's entry on the [template list](https://www.ob
 * The code must be [validated](http://csslint.net/) and should contain no Errors (Warnings are fine).
 * All CSS classes must be name-spaced with `div.[slug]` to prevent modifying the rest of the page.
 * Any external resources included via `@import` must come from a publicly accessible, trusted source.
-** [Google web fonts](https://fonts.google.com/) may be used in this way, but other font sources should be vetted.
-** [Common source files](https://github.com/ChainsawXIV/DST/tree/master/common) may be referenced from this repository via GitHub Pages.
-** An individual sheet's CSS should be provided directly, not linked externally.
-** Contact [ChainsawXIV](https://www.obsidianportal.com/profile/ChainsawXIV) via OP's messaging system for review of other sources.
+    * [Google web fonts](https://fonts.google.com/) may be used in this way, but other font sources should be vetted.
+    * [Common source files](https://github.com/ChainsawXIV/DST/tree/master/common) may be referenced from this repository via GitHub Pages.
+    * An individual sheet's CSS should be provided directly, not linked externally.
+    * Contact [ChainsawXIV](https://www.obsidianportal.com/profile/ChainsawXIV) via OP's messaging system for review of other sources.
 
 ### JS Standards
 
