@@ -27,10 +27,17 @@ The reviewer will go to your sheet's entry on the [template list](https://www.ob
     * [Common source files](https://github.com/ChainsawXIV/DST/tree/master/common) may be referenced from this repository directly ([example](https://chainsawxiv.github.io/DST/common/css/csx_exalted_common.css)).
     * An individual sheet's CSS should be provided directly, not linked externally.
     * Contact [ChainsawXIV](https://www.obsidianportal.com/profile/ChainsawXIV) via OP's messaging system for review of other sources.
+* The code should not be minified, and should be in a generally human-readable state.
 
 ### JS Standards
 
-* The code will be [validated](http://esprima.org/demo/validate.html) and should contain no Errors.
+* The code must be [validated](http://esprima.org/demo/validate.html) for basic syntax and integrity and should contain no Errors.
+* All function names must be prepended with the slug to avoid collision with other scripts.
+* No external scrips may be included, except from this repository or another trusted source.
+    * Look for the creation of any `script` elements, and any non-image URLs in the source code.
+    * Common shims, frameworks, and so on are explicitly not allowed, for compatibility reasons.
+    * Contact [ChainsawXIV](https://www.obsidianportal.com/profile/ChainsawXIV) via OP's messaging system for review of prospective sources.
+* The code should not be minified, and should be in a generally human-readable state.
 
 
 ## Functional Review
