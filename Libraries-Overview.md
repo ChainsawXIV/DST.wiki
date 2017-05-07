@@ -6,3 +6,14 @@ The CSX libraries are designed to provide enhanced UI options for creating DSTs.
 
 The combined script and css files can be included directly in your sheet:
 
+	// Include the shared script file
+	var includes = document.createElement('script');
+	includes.type = 'text/javascript';
+	includes.src = 'https://innersecure.net/~omnichr/external/op/dst/js/csx_dd4e_common.js';
+	includes.onload = function(){
+		// Fix container properties
+		csx_firstParentWithClass(csx_opts.defaultContext,'dynamic_sheet_container').style.overflow = 'visible';
+		// Set up the editing interface
+		csx_opts.setupCallback();
+	};
+	document.body.appendChild(includes);
