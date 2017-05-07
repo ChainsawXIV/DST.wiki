@@ -13,7 +13,7 @@ The reviewer will go to your sheet's entry on the [template list](https://www.ob
 ### HTML Standards
 
 * The code must be HTML 4.01 Transitional [valid](https://validator.w3.org/#validate_by_input) with no missing or extra end tags.
-* * Other errors and warnings are usually fine, as long as they don't break the page flow.
+    * Other errors and warnings are usually fine, as long as they don't break the page flow.
 * The code may not contain `<head>`, `<html>`, or `<body>` tags, since it will be embedded.
 * The code may not contain `<script>` tags or load any external files except images.
 
