@@ -4,7 +4,9 @@ The CSX libraries are designed to provide enhanced UI options for creating DSTs.
 
 * **csx_exalted_common** ([JavaScript](https://chainsawxiv.github.io/DST/common/js/csx_exalted_common.js), [CSS](https://chainsawxiv.github.io/DST/common/css/csx_exalted_common.css)) includes Utils, Check, Edit, List, Pips, Tab, and Tip and is designed for Exalted and other White Wolf systems.
 
-The combined script and css files can be included directly in your sheet:
+# Including Files
+
+To use these libraries, you will need to include both the JS and CSS file(s) for the components you want to use. This can be done easily enough by importing them directly from GitHub in your sheet's script and CSS pages:
 
 **JavaScript Include**
 
