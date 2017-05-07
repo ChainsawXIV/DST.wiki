@@ -2,7 +2,7 @@ The CSX libraries are designed to provide enhanced UI options for creating DSTs.
 
 * **csx_dd4e_common** ([JavaScript](http://chainsawxiv.github.io/DST/common/js/csx_dd4e_common.js), [CSS](http://chainsawxiv.github.io/DST/common/css/csx_dd4e_common.css)) includes Utils, Edit, List, Tab, Tip, and Import and is designed to support 4th Edition Dungeons & Dragons.
 
-* **csx_dd4e_common** ([JavaScript](http://chainsawxiv.github.io/DST/common/js/csx_exalted_common.js), [CSS](http://chainsawxiv.github.io/DST/common/css/csx_exalted_common.css)) includes Utils, Check, Edit, List, Pips, Tab, and Tip and is designed for Exalted and other White Wolf systems.
+* **csx_exalted_common** ([JavaScript](http://chainsawxiv.github.io/DST/common/js/csx_exalted_common.js), [CSS](http://chainsawxiv.github.io/DST/common/css/csx_exalted_common.css)) includes Utils, Check, Edit, List, Pips, Tab, and Tip and is designed for Exalted and other White Wolf systems.
 
 The combined script and css files can be included directly in your sheet:
 
