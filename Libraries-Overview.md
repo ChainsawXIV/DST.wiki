@@ -46,12 +46,14 @@ This component expects the existence of a formatting button bar in `context` wit
 	</div>
 
 **Field Methods**
-* **field.value()** - Returns the current value of the checkbox element.
-* **field.render()** - Converts the raw text form of the field to checkbox mode.
-* **field.unrender()** - Converts the checkbox back to its raw text form.
-* **field.activate()** - Makes the checkbox interactable for the user.
-* **field.click()** - Toggles the state of the checkbox.
-* **field.onUpdate()** - Callback when toggled. Override as desired.
+* **field.value()** - Returns the current string value of the editable field.
+* **field.render()** - Converts the raw text form of the field to editable mode.
+* **field.unrender()** - Converts the field back to its raw text form.
+* **field.enable()** - Makes the checkbox interactable for the user.
+* **field.activate()** - Activates the field and shows the formatting bar.
+* **field.deactivate()** - Deactivates the field and hides the formatting bar.
+* **field.update()** - Callback when toggled. Override as desired.
+* **field.select()** - Selects all of the text in the field.
 
 ## Data Import
 
