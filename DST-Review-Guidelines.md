@@ -57,3 +57,11 @@ Functional review should be performed in a clean test campaign, with no custom C
 
 ### Review Process
 
+* The sheet should be checked to make sure it remains inside its allotted page space.
+* The fields on the sheet should be filled out, saved, and check to make sure it works.
+    * Fill each field with a unique value, to make sure there are no name collisions.
+* Any custom functionality (calculated fields, lists, etc.) should work as expected.
+
+## Updated Sheets
+
+If the submission being reviewed is an update to an existing sheet, the DST moderator will also need to ensure that the update doesn't cause users of the previous version to lose data. To enable this, the author should provide a link to a character saved using the previous version which has _not_ been saved with the updated sheet, and the reviewer should confirm that all of the data is correctly loaded.
