@@ -9,12 +9,12 @@
 * [Overview](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview)
 * [Check Boxes](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#check-boxes)  
 * [Editable Fields](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#editable-fields)  
-* [Data Import]()  
-* [Dynamic Lists]()  
+* [Dynamic Lists](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#dynamic-lists)  
 * [Pips Rows]()  
 * [Sheet Tabs]()  
 * [Tool Tips]()  
 * [Utilities]()  
+* [Data Import]()  
 
 **DST Tools**
 * [Class Ripper]()  
