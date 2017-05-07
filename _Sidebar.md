@@ -4,7 +4,7 @@ Authoring DSTs
 
     DST Dev Kit
 
-    [Review Process](https://github.com/ChainsawXIV/DST/wiki/DST-Review-Guidelines)
+    Review Process
 
 DST Libraries
 
