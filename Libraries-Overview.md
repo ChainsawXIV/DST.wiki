@@ -2,6 +2,34 @@ The CSX libraries are designed to provide enhanced UI options for creating DSTs.
 
 # Components
 
+## Check Boxes
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_check.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_check.css))
+
+Converts each element in `context` with the `check` class into a check box type UI element. All `check` elements are expected to be `<span>` elements which are also tagged with the `dsf` and `dsf_[field name]` classes which would cause it to be saved as a text value by default.
+
+A check mark is comprised of two nested `<div>` elements, an inner element with the `checkBorder` class, and an out element with the `checkMark` class, and either the `checkOn` or `checkOff` class depending on the status of the check box, both of which are placed within the original `<span>`. Default appearance is defined in the associated CSS file, but can be overridden as desired.
+
+**Field Methods**
+* field.value() - Returns the current value of the checkbox element.
+* field.render() - Converts the raw text form of the field to checkbox mode.
+* field.unrender() - Converts the checkbox back to its raw text form.
+* field.activate() - Makes the checkbox interactable for the user.
+* field.click() - Toggles the state of the checkbox.
+* field.onUpdate() - Callback when toggled. Override as desired.
+
+## Editable Fields
+
+## Data Import
+
+## Dynamic Lists
+
+## Pips Rows
+
+## Sheet Tabs
+
+## Tool Tips
+
+## Utilities
 
 
 # Common Files
