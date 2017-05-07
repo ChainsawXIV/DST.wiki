@@ -55,9 +55,46 @@ This component expects the existence of a formatting button bar in `context` wit
 * **field.update()** - Callback when toggled. Override as desired.
 * **field.select()** - Selects all of the text in the field.
 
-## Data Import
-
 ## Dynamic Lists
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_list.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_list.css))
+
+Converts each element in `context` with the `list` class into a dynamic list with items that can be dragged and dropped by the user, support for multiple columns, and so on.
+
+The element in question is expected to be a `<ul>` a class in the form of `list_[list name]` which defines its name for purposes of adding items, and containing several other required elements, similar to:
+
+	<ul class="group list list_mutations">
+		<li class="proto item">
+			<div class="handle"><div></div></div>
+			<span class="edit dslf dslf_mutation fullcolumn singlerow" defaultString="Name">Name</span>
+			<span class="tip dslf dslf_tip"></span>
+		</li>
+		<span class="oldfields hidden">
+			[{"mutation":"merit","tip":"merit_tip"},{"mutation":"flaw","tip":"flaw_tip"}]
+		</span>
+		<span class="dsf dsf_mutations readonly hidden"></span>
+	</ul>
+
+The `li` with the `proto` class is the template for each item in the list, and must contain the `handle` div, which users will click on to drag the item. Editable fields (of whatever type) may be placed here, but use the `dslf` and `dslf_[field name]` classes to define how they will be saved, rather than the standard `dsf` and `dsf_[field name]`.
+
+The `oldfields` element contains a stringified JSON object which is used to convert lists from a previous list system to the new system, and maps each old field to a new field. Each object in the array contains a set of key and value pairs which define a field in the row, allowing multiple lists to be compiled into one. You are unlikely to use this, but should define it - simply make a key value pair for each field in your rows, where key and value are the same.
+
+The final `<span>` within the list is the actual field which will store the data from your list (in the form of a stringified JSON blob). As its classes imply, it is a totally standard text field which is both hidden and read only. Make sure that the field name you use matches the name for the list itself.
+
+In addition to the lists themselves, the function will convert elements in `context` to buttons for adding list items (with class `add` and `addto_[list name]`), and drop zones for deleting them (with class `trash`), where applicable.
+
+**Delete Drop Zone**
+    <span class="interface trash"></span>
+
+**Add Item Button**
+    <span class="interface add addto_mutations" title="Add Merit or Flaw"></span>
+
+**Field Methods**
+* **field.value()** - Returns the current value of the checkbox element.
+* **field.render()** - Converts the raw text form of the field to checkbox mode.
+* **field.unrender()** - Converts the checkbox back to its raw text form.
+* **field.activate()** - Makes the checkbox interactable for the user.
+* **field.click()** - Toggles the state of the checkbox.
+* **field.onUpdate()** - Callback when toggled. Override as desired.
 
 ## Pips Rows
 
@@ -66,6 +103,8 @@ This component expects the existence of a formatting button bar in `context` wit
 ## Tool Tips
 
 ## Utilities
+
+# Data Import
 
 
 # Common Files
