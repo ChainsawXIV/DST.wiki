@@ -1,6 +1,6 @@
-The CSX libraries are designed to provide enhanced UI options for creating DSTs.
+The CSX libraries are designed to provide enhanced UI options for creating DSTs. They're broken up into components which are designed to work together, but are mostly independent, so that you can include only those you intend to use.
 
-# Component Libraries
+# Components
 
 
 
@@ -31,5 +31,5 @@ To use these libraries, you will need to include both the JS and CSS file(s) for
 
 	@import url(https://chainsawxiv.github.io/DST/common/css/csx_dd4e_common.css);
 
-# Configuration & Setup
+# Configuration
 
