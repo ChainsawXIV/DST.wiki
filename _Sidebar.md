@@ -18,7 +18,7 @@
     * [Data Import](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#data-import)  
 * [Common Files](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#common-files)  
 * [Including Files](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#including-files)  
-* [Configuration]()
+* [Configuration](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#configuration)
 
 **DST Tools**
 * [Class Ripper]()  
