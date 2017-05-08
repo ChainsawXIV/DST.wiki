@@ -10,7 +10,6 @@ All elements expect the existence of a variable called `csx_opts` in the global 
 		'setupCallback': function(item){chainsawxiv_dd4e_setup(item);},
 		'uiContainer': function(){return document;},
 		'defaultFieldValue':'',
-		'imagePath':'https://chainsawxiv.github.io/DST/common/images/',
 		'defaultContext':document.getElementById(data.containerId),
 		'uiContainer':csx_opts.defaultContext.querySelector('.uicontainer'),
 		'isEditable':data.isEditable
