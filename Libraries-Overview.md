@@ -154,7 +154,7 @@ Editing tool tips is handled through the `edit` component outlined above, so tha
 * **field.show(** event **)** - Shows the tool tip under the mouse cursor.
 * **field.move(** event **)** - Re-positions the tool tip under the mouse cursor.
     * Event's `pageX` and `pageY` properties are the coordinates of the cursor.
-* **field.hide() - Hides the tool tip.
+* **field.hide()** - Hides the tool tip.
 
 ## Utilities
 
