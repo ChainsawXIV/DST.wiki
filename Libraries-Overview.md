@@ -156,9 +156,18 @@ Editing tool tips is handled through the `edit` component outlined above, so tha
     * Event's `pageX` and `pageY` properties are the coordinates of the cursor.
 * **field.hide()** - Hides the tool tip.
 
-## Utilities
-
 ## Sheet Tabs
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_tab.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_tab.css))
+
+Converts each element in `context` with the `tab` and `tab_[name]` classes into a clickable button which shows a corresponding element with classes `page` and `page_[name]` when clicked, while hiding all other `page` elements. The active tab and page are both assigned the `active` class, for styling purposes.
+
+The component expects there to be a `page` element for every `tab` element, and for there to be one tab (and corresponding page) with the name `crunch`, for defaulting purposes.
+
+**Field Methods**
+* **tab.page()** - Returns the name of the tab.
+* **tab.activate(** name **)** - Toggles which tab and page are active.
+
+## Utilities
 
 ## Data Import
 
