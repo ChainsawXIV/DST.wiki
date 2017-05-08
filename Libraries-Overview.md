@@ -216,3 +216,31 @@ To use these libraries, you will need to include both the JS and CSS file(s) for
 
 # Configuration
 
+To use the components you've selected, you'll need to wait until the script is available (by putting something like the code just above in your sheet's `[slug]_dataPostLoad()` function, then apply them to your sheet with using the callback function you defined there, like so:
+
+	function chainsawxiv_dd4e_setup(context){
+		// Provide default context
+		if (context == undefined)
+			context = csx_opts.defaultContext;
+		// Do setup for interfaces
+		csx_edit(context);
+		csx_tip(context);
+		csx_list(context);
+		csx_tab(context);
+	}
+
+You'll also need to tell all of your elements to pack themselves up and make ready just before your sheet is saved, by adding something like the following to your `[slug]_dataPreSave()` sheet function:
+
+	// Default the context if not set
+	var context = csx_opts.defaultContext;
+
+	// Bake everything down to its field values
+	var edits = context.querySelectorAll('.dsf:not(.readonly),.edit');
+	for (var i = 0; i < edits.length; i++)
+		edits[i].unrender();
+
+	var lists = context.querySelectorAll('.list');
+	for (var i = 0; i < lists.length; i++)
+		lists[i].unrender();	
+
+As a rule, you need to make sure that you `unrender()` every element that has that method, to make sure it can be properly saved.
