@@ -135,13 +135,32 @@ The component expects `csx_opts.uiContainer` to be defined as an element where i
 **Field Properties**
 * **field.pipThresholds** - An array of integers, the spacing of the pips in pixels.
 
-## Sheet Tabs
-
 ## Tool Tips
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_tip.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_tip.css))
+
+Converts each element in `context` with the `tip` class into an icon which the user can click to fill in a tool tip. The tool tip will be shown when hovering over the tip's parent element when it is not editable.
+
+The component expects `csx_opts.uiContainer` to be defined and to contain an element with class `tipBox` which itself contains an element classed `tipArea` and `edit`. These elements are used to show and edit the tool tip, and may look like this:
+
+	<div class="tipBox">
+		<div class="contentBox">
+			<div class="tipArea edit"></div>
+		</div>
+	</div>
+
+Editing tool tips is handled through the `edit` component outlined above, so that is a required component if you intend to have user editable tips, though you might use this without it, combined with hard-coded data, to add non-editable tips to elements of your template.
+
+**Field Methods**
+* **field.show(** event **)** - Shows the tool tip under the mouse cursor.
+* **field.move(** event **)** - Re-positions the tool tip under the mouse cursor.
+    * Event's `pageX` and `pageY` properties are the coordinates of the cursor.
+* **field.hide() - Hides the tool tip.
 
 ## Utilities
 
-# Data Import
+## Sheet Tabs
+
+## Data Import
 
 
 # Common Files
