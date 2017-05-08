@@ -1,8 +1,8 @@
 [Main Page](https://github.com/ChainsawXIV/DST/wiki/)
 
 **Authoring DSTs**
-* [Starter Guide]()  
-* [DST Dev Kit]()  
+* Starter Guide  
+* DST Dev Kit  
 * [Review Process](https://github.com/ChainsawXIV/DST/wiki/DST-Review-Guidelines)  
 
 **DST Libraries**
