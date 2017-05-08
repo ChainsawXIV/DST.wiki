@@ -1,0 +1,5 @@
+The [class ripper script](https://github.com/ChainsawXIV/DST/blob/master/tools/class_extractor.html) can be used to extract all of the editable field class names from an existing DST's HTML code. It's useful for producing a check list during major overhauls, and for ensuring cross-compatibility between sheets.
+
+It gets the job done, but the script is extremely primitive at this point, and you'll need to edit the page itself to use it. Open up the file and replace everything from line 23 on with your sheet's HTML, making sure to add `id="source"` to your top level container (or add a container with that id, if you prefer, just so long as all the code you want analyzed is contained within the element in question).
+
+Stick the page in your browser, hit the button, and you'll get a handy list of all your classes, with list-item based classes indented in it.
