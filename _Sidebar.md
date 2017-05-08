@@ -12,8 +12,8 @@
 * [Dynamic Lists](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#dynamic-lists)  
 * [Pips Rows](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#pips-rows)  
 * [Tool Tips](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#tool-tips)  
-* [Utilities]()  
 * [Sheet Tabs]()  
+* [Utilities]()  
 * [Data Import]()  
 
 **DST Tools**
