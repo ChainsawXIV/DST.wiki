@@ -105,7 +105,7 @@ Note that the autobalance toggle uses the `check` UI element outlined above for 
 **Field Methods**
 * **field.load()** - Parses the default string field value and populates the list.
 * **field.clear()** - Removes all the items from a list.
-* **field.render(**listData**)** - Fills the list with items based on a data object.
+* **field.render(** listData **)** - Fills the list with items based on a data object.
 * **field.unrender()** - Fills the list's storage field with it's JSON string value.
 * **field.addItem(** data **)** - Creates a new item in the list with the provided data.
 * **field.makeDragable(** item **)** - Enables dragging for a given list item.
