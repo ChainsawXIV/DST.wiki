@@ -11,7 +11,7 @@
 * [Editable Fields](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#editable-fields)  
 * [Dynamic Lists](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#dynamic-lists)  
 * [Pips Rows](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#pips-rows)  
-* [Tool Tips]()  
+* [Tool Tips](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#tool-tips)  
 * [Utilities]()  
 * [Sheet Tabs]()  
 * [Data Import]()  
