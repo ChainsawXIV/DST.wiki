@@ -168,9 +168,25 @@ The component expects there to be a `page` element for every `tab` element, and 
 * **tab.activate(** name **)** - Toggles which tab and page are active.
 
 ## Utilities
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_utils.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_utils.css))
+
+Unlike other components, this component does not act on `context` or require `csx_opts`. It contains a single function, `csx_firstParentWithClass( node, class )` which find the first parent of the specified node with the specified class name.
+
+It is used by some sheets to select up the DOM to the container that houses a sheet, and specify formatting options such as `min-width` and `overflow` which are required for a fixed width sheet to display properly in the responsive layout.
 
 ## Data Import
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_import.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_import.css))
 
+This component contains a collection of functions used to import character data from the `dd4e` file format saved by the 4th Edition Dungeons & Dragons character builder program.
+
+The component expects to be referenced directly in the template's HTML, as follows:
+
+	<input name="import_select" class="import_browser" type="file" onchange="csx_importFile();" />
+	<span class="import_confirm">Character Imported &#10003;</span>
+
+**Component Functions**
+* **csx_importFile()** - Get's the file `import_browser`, parses it into data.
+* **csx_applyData(** data **)** - Fills available data into the sheet's fields.
 
 # Common Files
 
