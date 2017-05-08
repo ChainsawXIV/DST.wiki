@@ -107,8 +107,8 @@ Note that the autobalance toggle uses the `check` UI element outlined above for 
 * **field.clear()** - Removes all the items from a list.
 * **field.render(**listData**)** - Fills the list with items based on a data object.
 * **field.unrender()** - Fills the list's storage field with it's JSON string value.
-* **field.addItem(**data**)** - Creates a new item in the list with the provided data.
-* **field.makeDragable(**item**)** - Enables dragging for a given list item.
+* **field.addItem(** data **)** - Creates a new item in the list with the provided data.
+* **field.makeDragable(** item **)** - Enables dragging for a given list item.
 * **contentHeight()** - Returns the height in pixels of the contents of the list.
 * **balanceColumns()** - Rebalances the contents of the list over its columns.
 
@@ -128,11 +128,9 @@ The component expects `csx_opts.uiContainer` to be defined as an element where i
 * **field.range()** - Returns the maximum number of pips in the field.
 * **field.value()** - Returns the current value of the field.
 * **field.render()** - (Re)draws the pips according to the field properties and value.
-
-* **field.unrender()** - Converts the checkbox back to its raw text form.
-* **field.activate()** - Makes the checkbox interactable for the user.
-* **field.click()** - Toggles the state of the checkbox.
-* **field.onUpdate()** - Callback when toggled. Override as desired.
+* **field.unrender()** - Converts the pips back to its raw value form.
+* **field.click(** value **)** - Sets the value of the field to the specified value.
+* **field.update()** - Callback when modified. Override as desired.
 
 **Field Properties**
 * **field.pipThresholds** - An array of integers, the spacing of the pips in pixels.
