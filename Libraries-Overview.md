@@ -116,6 +116,26 @@ Note that the autobalance toggle uses the `check` UI element outlined above for 
 * **field.lastColumn** - For multi-column lists, the element of the last column.
 
 ## Pips Rows
+([JavaScript](https://github.com/ChainsawXIV/DST/blob/master/common/js/csx_pips.js), [CSS](https://github.com/ChainsawXIV/DST/blob/master/common/css/csx_pips.css))
+
+Converts each element in `context` with the `pips` class into a row of pips of the type used in White Wolf game systems - numeric scores shown as a number of dots in a row. The maximum number of pips shown is set with the class `pipsRange_[number]`.
+
+Each pip is comprised of two nested `<div>` elements, the outer of which has the classes `pip` and `pipOn` or `pipOff` as appropriate, and the inner of which has the class `pipBorder` and is the ring around the pip.
+
+The component expects `csx_opts.uiContainer` to be defined as an element where its context menu will be set up. There's no need to create the menu in your HTML however - just give it a container to live in.
+
+**Field Methods**
+* **field.range()** - Returns the maximum number of pips in the field.
+* **field.value()** - Returns the current value of the field.
+* **field.render()** - (Re)draws the pips according to the field properties and value.
+
+* **field.unrender()** - Converts the checkbox back to its raw text form.
+* **field.activate()** - Makes the checkbox interactable for the user.
+* **field.click()** - Toggles the state of the checkbox.
+* **field.onUpdate()** - Callback when toggled. Override as desired.
+
+**Field Properties**
+* **field.pipThresholds** - An array of integers, the spacing of the pips in pixels.
 
 ## Sheet Tabs
 
