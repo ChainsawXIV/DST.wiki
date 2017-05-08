@@ -21,4 +21,4 @@
 * [Configuration](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#configuration)
 
 **DST Tools**
-* [Class Ripper]()  
+* [Class Ripper](https://github.com/ChainsawXIV/DST/wiki/Class-Ripper-Script)  
