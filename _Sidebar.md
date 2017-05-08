@@ -13,7 +13,7 @@
 * [Pips Rows](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#pips-rows)  
 * [Tool Tips](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#tool-tips)  
 * [Sheet Tabs](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#sheet-tabs)  
-* [Utilities]()  
+* [Utilities](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview#utilities)  
 * [Data Import]()  
 
 **DST Tools**
