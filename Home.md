@@ -4,4 +4,4 @@ If all you're looking to do is _use_ a dynamic sheet for characters in your game
 
 * If you're an author interested in creating or updating a DST, [start here](https://github.com/ChainsawXIV/DST/wiki/Starter-Guide).
 * If you're looking for documentation on the shared libraries, [look over here](https://github.com/ChainsawXIV/DST/wiki/Libraries-Overview).
-* If you need to know about the tools that are available here, [find it here]().
+* If you need to know about the tools that are available here, [find it here](https://github.com/ChainsawXIV/DST/wiki/Class-Ripper-Script).
