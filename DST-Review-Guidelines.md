@@ -26,7 +26,9 @@ The reviewer will go to your sheet's entry on the [template list](https://www.ob
     * Other errors and warnings are usually fine, as long as they don't break the page flow.
 * The code may not contain `<head>`, `<html>`, or `<body>` tags, since it will be embedded.
 * The code may not contain `<script>` tags or load any external files except images.
+* The code must not contain or rely upon the use of the `id` property on any tags.
 * The code should not be [minified](https://en.wikipedia.org/wiki/Minification_(programming)), and should be in a generally human-readable state.
+* The `dsf_name`, `dsf_player`, `dsf_campaign`, `dsf_dst_author`, and `dsf_bio` fields must exist.
 
 ### CSS Standards
 
