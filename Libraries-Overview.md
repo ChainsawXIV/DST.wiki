@@ -20,6 +20,8 @@ All elements expect the existence of a variable called `csx_opts` in the global 
 
 Converts each element in `context` with the `check` class into a check box type UI element. All `check` elements are expected to be `<span>` elements which are also tagged with the `dsf` and `dsf_[field name]` classes which would cause it to be saved as a text value by default. The element should also be tagged with the `readonly` class, to prevent it from being turned into an editable text field.
 
+You can also include the class `checkDefaultOn` if you want the check mark to be ticked by default.
+
 A check mark is comprised of two nested `<div>` elements, an inner element with the `checkBorder` class, and an out element with the `checkMark` class, and either the `checkOn` or `checkOff` class depending on the status of the check box, both of which are placed within the original `<span>`. Default appearance is defined in the associated CSS file, but can be overridden as desired.
 
 **Field Methods**
