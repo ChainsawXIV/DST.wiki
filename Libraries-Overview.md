@@ -37,7 +37,7 @@ A check mark is comprised of two nested `<div>` elements, an inner element with 
 
 Converts each element in `context` with the `dsf` or `edit` classes into an inline editable text field with basic formatting support.
 
-This component expects the existence of a formatting button bar in `context` with the `formatBar` class, and will not function correctly if it is not provided.
+The component expects `csx_opts.uiContainer` to be defined and to contain a formatting button bar with the `formatBar` class, and will not function correctly if it is not provided.
 
 	<div class="formatBar">
 		<button type="button" class="boldButton" title="Bold (Ctrl+B)"></button>
